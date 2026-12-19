@@ -1,0 +1,24 @@
+/* Sky Ring Courier page shell: full-window canvas, postal title card. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #79b5d9;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+#stage { position: fixed; inset: 0; }
+#sky { display: block; width: 100%; height: 100%; cursor: crosshair; }
+#title-card { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: min(560px, 92vw); padding: 26px 34px 22px; border-radius: 18px;
+  background: rgba(16, 34, 48, 0.82); color: #f4ecd8; text-align: center;
+  border: 2px solid rgba(255, 205, 92, 0.65);
+  box-shadow: 0 24px 60px rgba(8, 24, 38, 0.45); backdrop-filter: blur(3px); }
+#title-card .eyebrow { margin: 0; letter-spacing: 0.34em; font-size: 12px; color: #ffcd5c; }
+#title-card h1 { margin: 6px 0 8px; font-size: 46px; line-height: 1.02; font-weight: 800; }
+#title-card .lede { margin: 0 auto 14px; max-width: 46ch; line-height: 1.45; color: #dcebf2; }
+#title-card .keys { list-style: none; margin: 0 auto 16px; padding: 12px 16px; max-width: 430px;
+  background: rgba(255, 255, 255, 0.07); border-radius: 12px; line-height: 1.75; font-size: 15px; }
+#title-card .keys b { color: #ffcd5c; }
+#takeoff { font: inherit; font-size: 19px; font-weight: 800; letter-spacing: 0.04em;
+  padding: 11px 42px; border: 0; border-radius: 999px; cursor: pointer;
+  background: linear-gradient(#ffd970, #f0a63c); color: #402a08;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+#takeoff:hover { filter: brightness(1.07); }
+#title-card .fine { margin: 13px 0 0; font-size: 13px; color: #b9d2de; line-height: 1.45; }
+#title-card.hidden { display: none; }
