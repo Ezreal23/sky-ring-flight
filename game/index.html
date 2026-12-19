@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Ring Courier — a small flight game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Sky Ring Courier flight game canvas"></canvas>
+  <section id="title-card">
+    <p class="eyebrow">VALLEY POSTAL AIR SERVICE</p>
+    <h1>Sky Ring Courier</h1>
+    <p class="lede">Thread the glowing courier rings over the river valley,
+       mind your fuel and airspeed, then bring the little mail plane home
+       to runway 36 for a gentle landing.</p>
+    <ul class="keys">
+      <li><b>W / S</b> or <b>&uarr; / &darr;</b> climb &amp; descend</li>
+      <li><b>A / D</b> or <b>&larr; / &rarr;</b> bank and turn</li>
+      <li><b>Shift / Ctrl</b> or <b>+ / &minus;</b> throttle</li>
+      <li><b>Space</b> air brake &middot; <b>C</b> cockpit view &middot; <b>R</b> restart</li>
+      <li><b>Drag mouse</b> to steer &middot; <b>P</b> pause &middot; <b>M</b> sound</li>
+    </ul>
+    <button id="takeoff" type="button">Take off</button>
+    <p class="fine">Three sorties: Ring Run, Low Courier, Home Landing.
+       Stall below 55 knots. Land slow, flat and on the runway to refuel.</p>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
